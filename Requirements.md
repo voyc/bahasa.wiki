@@ -10,3 +10,5 @@ In addition to the teachers' lessons, Bahasa can generate a review lesson, pulli
 
 Build upon what the user already knows.  Always give him a combination of what he has mastered and what he's working on.
 
+Auto-scoring
+
