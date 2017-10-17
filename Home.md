@@ -8,3 +8,4 @@ Welcome to the bahasa wiki!
 
 [[Implementation Plan]]
 
+[[Future Features]]
